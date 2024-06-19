@@ -1,0 +1,33 @@
+Enter demo to run (numpy/performance/plotting/all): numpy
+
+--- NumPy Array Operations ---
+Array A: [1 2 3 4 5]
+Array B: [10 20 30 40 50]
+A + B: [11 22 33 44 55]
+Mean of A: 3.0
+Standard Deviation of B: 14.14
+
+
+Exploring Scientific Python Libraries
+Enter demo to run (numpy/performance/plotting/all): performance
+
+--- Vectorization vs Loops ---
+Loop time: 0.2556 seconds
+Vectorized time: 0.0000 seconds
+
+
+Enter demo to run (numpy/performance/plotting/all): all
+
+--- NumPy Array Operations ---
+Array A: [1 2 3 4 5]
+Array B: [10 20 30 40 50]
+A + B: [11 22 33 44 55]
+Mean of A: 3.0
+Standard Deviation of B: 14.14
+
+--- Vectorization vs Loops ---
+Loop time: 0.1929 seconds
+Vectorized time: 0.0018 seconds
+
+--- Matplotlib Plotting ---
+Plot saved as 'sine_wave.png'

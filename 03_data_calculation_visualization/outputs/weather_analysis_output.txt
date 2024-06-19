@@ -1,0 +1,28 @@
+Sample data created: weather_data.csv
+
+--- Data Overview ---
+         Date        City  Temp_C  Humidity
+0  2023-01-01  Biratnagar      12        80
+1  2023-01-02  Biratnagar      15        75
+2  2023-01-03  Biratnagar      17        90
+3  2023-01-04  Biratnagar       9        85
+4  2023-01-05  Biratnagar      13        70
+
+--- Descriptive Statistics ---
+         Temp_C   Humidity
+count   5.00000   5.000000
+mean   13.20000  80.000000
+std     3.03315   7.905694
+min     9.00000  70.000000
+25%    12.00000  75.000000
+50%    13.00000  80.000000
+75%    15.00000  85.000000
+max    17.00000  90.000000
+
+--- Cold Days (Temp < 15) ---
+         Date        City  Temp_C  Humidity
+0  2023-01-01  Biratnagar      12        80
+3  2023-01-04  Biratnagar       9        85
+4  2023-01-05  Biratnagar      13        70
+
+Average Humidity: 80.0%

@@ -1,0 +1,53 @@
+D:\python\04_task_manager>python main.py
+
+--- Task Manager ---
+1. View Tasks
+2. Add Task
+3. Complete Task
+4. Exit
+Select an option: 1
+No tasks found.
+
+--- Task Manager ---
+1. View Tasks
+2. Add Task
+3. Complete Task
+4. Exit
+Select an option: 2
+Enter task title: Training
+Enter task description: Aja jasari pani yo saknu cha
+Task added!
+
+--- Task Manager ---
+1. View Tasks
+2. Add Task
+3. Complete Task
+4. Exit
+Select an option: 1
+1. [ ] Training: Aja jasari pani yo saknu cha
+
+--- Task Manager ---
+1. View Tasks
+2. Add Task
+3. Complete Task
+4. Exit
+Select an option: 3
+1. [ ] Training: Aja jasari pani yo saknu cha
+Enter task number to complete: 1
+Task marked as completed!
+
+--- Task Manager ---
+1. View Tasks
+2. Add Task
+3. Complete Task
+4. Exit
+Select an option: 1
+1. [X] Training: Aja jasari pani yo saknu cha
+
+--- Task Manager ---
+1. View Tasks
+2. Add Task
+3. Complete Task
+4. Exit
+Select an option: 4
+Saving and exiting...
