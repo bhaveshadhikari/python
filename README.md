@@ -1,3 +1,5 @@
+!!! ARCHIVED [codebase of 2024] !!!
+
 # Hello WOrld, Python Learning Journey
 Hi! This is where I am keeping all the code I am writing while learning Python. I am starting from the very basics and slowly trying to build bigger things.
 
